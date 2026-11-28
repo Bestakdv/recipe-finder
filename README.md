@@ -12,12 +12,14 @@ Whenever I am home, I often have ingredients lying around, but it's hard to figu
 2. The program searches TheMealDB for meals that use each ingredient
 3. It counts how many of your ingredients each meal uses and shows the top 5
 4. You pick a meal and it shows the full recipe with the ingredients you are missing marked
+5. You can save the recipe to your favorites which are shown the next time you start the program
 
-The code is split into 5 classes:
+The code is split into 6 classes:
 - `Main`: reads input, prints results, and handles errors
 - `ApiClient`: sends requests to TheMealDB and turns the JSON into Java objects
 - `RecipeFinder`: counts and ranks meals and finds missing ingredients
 - `Meal` and `Recipe`: hold the data for a search result and a full recipe
+- `Favorites`: saves and loads favorite recipes from favorites.txt
 
 ![System Diagram](docs/RecipeFinder.drawio.png)
 
@@ -117,4 +119,4 @@ Heat the oil in a large flameproof casserole dish and brown the chicken pieces o
 
 ## Demo
 
-Video walkthrough: [https://www.youtube.com/watch?v=s2MwOmRj-xk](url)
+Video walkthrough: [https://www.youtube.com/watch?v=s2MwOmRj-xk](https://www.youtube.com/watch?v=s2MwOmRj-xk)
