@@ -100,6 +100,10 @@ You're missing 8 of 12 ingredients.
 Instructions:
 step 1
 Heat the oil in a large flameproof casserole dish and brown the chicken pieces on all sides ...
+(rest of the instructions shortened)
+
+Save this recipe to your favorites? (y/n): y
+Saved to favorites.
 ```
 
 ## Roadmap
