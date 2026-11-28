@@ -117,4 +117,4 @@ Heat the oil in a large flameproof casserole dish and brown the chicken pieces o
 
 ## Demo
 
-Video walkthrough: coming soon
+Video walkthrough: [https://www.youtube.com/watch?v=s2MwOmRj-xk](url)
